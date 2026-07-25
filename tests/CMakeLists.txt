@@ -6,4 +6,4 @@ target_link_libraries(NSGAII_test
     nsg2
 )
 
-add_test(NAME nsg2_gtests COMMAND $<TARGET_FILE:nsg2_test>)
+add_test(NAME nsg2_gtests COMMAND $<TARGET_FILE:NSGAII_test>)
